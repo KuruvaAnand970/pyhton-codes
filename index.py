@@ -1,0 +1,5 @@
+name = input("enter your name:")
+city = input("enter your city:")
+institute = input("enter your instiute:")
+course = input("enter your course:")
+print(f"i am {name} come to {city} and join in {institute} for {course} course.")
