@@ -38,7 +38,7 @@
 num=9
 x=1
 while x<=num//2:
-    if x**x=num:
+    if x**x==num:
        print("it is perfect sqaure")
     else:
         print("it is not a perfect sqaure")

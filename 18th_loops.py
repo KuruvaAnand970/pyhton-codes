@@ -37,8 +37,9 @@
 # for i range(1,11):
 #     print(f" 2 * {i} = {2*i}")
 
-year = int(input("enter a year:"))
-if (year%4==0 and year%100!=0) or (year%400==0):
-    print(f"{year} is leap year")
-else:
-    print(f"{year} is not leap year")
+# year = int(input("enter a year:"))
+# if (year%4==0 and year%100!=0) or (year%400==0):
+#     print(f"{year} is leap year")
+# else:
+#     print(f"{year} is not leap year")
+
